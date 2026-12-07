@@ -1103,10 +1103,24 @@ p {
   margin-bottom: 10px;
 }
 
+.project-subtitle {
+  color: var(--text-primary);
+  font-size: 0.94rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.project-context {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--cyan-accent);
+  margin-bottom: 10px;
+}
+
 .project-summary {
   color: var(--text-secondary);
   font-size: 0.92rem;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .project-thesis-title {
