@@ -200,14 +200,14 @@ function initProjectModal() {
       ]
     },
     "wireless-mesh": {
-      category: "Tugas Akhir • Politeknik Negeri Semarang",
-      title: "Wireless Mesh Self-Healing Network",
+      category: "Network System • Politeknik Negeri Semarang",
+      title: "SmartMesh Assistant",
       summary:
-        "Judul Tugas Akhir: \"Implementasi dan Analisis Wi-Fi Mesh Multi-Hop dengan Mekanisme Self Healing dan Sistem Monitoring Jaringan Berbasis Chatbot\".",
+        "Implementasi dan Analisis Wi-Fi Mesh Multi-Hop dengan Mekanisme Self-Healing dan Sistem Monitoring Jaringan Berbasis Chatbot (Tugas Akhir D4 Teknik Telekomunikasi Politeknik Negeri Semarang).",
       items: [
-        "Mengimplementasikan topologi jaringan Wi-Fi Mesh multi-hop yang memiliki mekanisme pemulihan rute otomatis (self-healing) saat terjadi gangguan node.",
-        "Mengintegrasikan sistem pemantauan status jaringan secara real-time berbasis chatbot.",
-        "Ringkasan ditampilkan secara umum tanpa menyebarkan dokumentasi tugas akhir internal."
+        "Mengimplementasikan Wi-Fi mesh multi-hop dengan mekanisme pemulihan rute otomatis (self-healing) saat terjadi gangguan node.",
+        "Menguji kinerja jaringan pada 1 sampai 4 hop melalui parameter throughput, latency, jitter, dan packet loss.",
+        "Memantau kondisi jaringan secara real-time lewat dashboard dan chatbot."
       ]
     },
     "solar-pju": {
