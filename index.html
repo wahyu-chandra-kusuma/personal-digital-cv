@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wahyu Chandra Kusuma — Personal Digital CV &amp; Portfolio</title>
+  <meta
+    name="description"
+    content="Personal Digital CV dan portofolio profesional Wahyu Chandra Kusuma — Mahasiswa Teknik Telekomunikasi Politeknik Negeri Semarang dengan pengalaman fiber optic (OTDR &amp; OPM), jaringan komputer (CCNA), dan proyek IoT."
+  />
+  <meta
+    name="keywords"
+    content="Wahyu Chandra Kusuma, Personal Digital CV, Teknik Telekomunikasi, Politeknik Negeri Semarang, Fiber Optic, OTDR, OPM, CCNA, Network Engineering, Telkominfra"
+  />
+  <meta name="author" content="Wahyu Chandra Kusuma" />
+  <meta name="theme-color" content="#060B18" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Wahyu Chandra Kusuma — Personal Digital CV &amp; Portfolio" />
+  <meta
+    property="og:description"
+    content="Telecommunications Engineering Student | IT Infrastructure Enthusiast. Portofolio akademik, pengalaman magang OSP FO Backbone, proyek IoT, dan sertifikasi BNSP/CCNA."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#profile" class="brand" aria-label="Beranda Wahyu Chandra Kusuma">
+        <span class="brand-mark" aria-hidden="true">CV</span>
+        <span class="brand-text">
+          <strong>Wahyu Chandra Kusuma</strong>
+          <small>Telecommunications Engineering</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-controls="primaryNav"
+        aria-expanded="false"
+        aria-label="Buka menu navigasi"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#profile" class="nav-link active">Profile</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. PERSONAL PROFILE / HERO -->
+    <section id="profile" class="hero-section">
+      <canvas id="networkCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Politeknik Negeri Semarang &bull; Jurusan Teknik Elektro &bull; D4 Teknik Telekomunikasi</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="greeting">Halo, saya</span>
+            <span class="name-gradient">Wahyu Chandra Kusuma</span>
+          </h1>
+
+          <p class="hero-role">
+            Telecommunications Engineering Student <span class="divider-pipe" aria-hidden="true">|</span> IT Infrastructure Enthusiast
+          </p>
+
+          <p class="hero-description">
+            Mahasiswa Jurusan Teknik Elektro, Program Studi D4 Teknik Telekomunikasi dengan fokus pada Network Engineering, jaringan Fiber Optic, dan pengembangan sistem Internet of Things (IoT).
+          </p>
+
+          <div class="hero-actions">
+            <a href="mailto:chandrakusuma024@gmail.com" class="btn btn-primary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+              <span>Kontak Email</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/wahyu-chandra-kusuma-"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <dl class="hero-meta">
+            <div class="meta-item">
+              <dt>Jurusan</dt>
+              <dd>Teknik Elektro</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Program Studi</dt>
+              <dd>D4 Teknik Telekomunikasi</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Bidang Minat</dt>
+              <dd>Network Eng., Fiber Optic &amp; IoT</dd>
+            </div>
+            <div class="meta-item">
+              <dt>Domisili</dt>
+              <dd>Semarang, Jawa Tengah</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Foto profil Wahyu Chandra Kusuma"
+              class="profile-image"
+              width="400"
+              height="400"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // TENTANG SAYA</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Profil akademik, pengalaman praktik industri, dan fokus ketertarikan di bidang telekomunikasi serta infrastruktur jaringan.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-main reveal">
+            <p>
+              Saya adalah mahasiswa <strong>Jurusan Teknik Elektro, Program Studi D4 Teknik Telekomunikasi</strong> di <strong>Politeknik Negeri Semarang</strong> (2023–2027) yang berfokus pada bidang <strong>Network Engineering, Fiber Optic, Internet of Things (IoT), dan Infrastruktur TI</strong>.
+            </p>
+            <p>
+              Saya memiliki pengalaman praktik industri dan proyek teknis yang berkelanjutan, mulai dari <strong>Praktik Kerja Lapangan</strong> bidang pemeliharaan fasilitas dan kelistrikan di <strong>PT Pertamina Lubricants</strong> (2022), pengembangan proyek IoT dan jaringan nirkabel selama perkuliahan, hingga magang proyek infrastruktur jaringan Fiber Optic (OSP FO Backbone &amp; RMJ) di <strong>Telkominfra</strong> (2026) yang mencakup pengukuran OTDR &amp; OPM, Factory Acceptance Test (FAT) kabel FO, serta Uji Terima dan Commissioning Test.
+            </p>
+            <p class="about-values">
+              Dalam setiap pekerjaan maupun organisasi, saya mengedepankan <strong>kejujuran</strong>, <strong>kedisiplinan</strong>, kemampuan <strong>pemecahan masalah</strong>, serta kolaborasi tim yang efektif.
+            </p>
+          </article>
+
+          <div class="about-highlights">
+            <div class="glass-card highlight-card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="3" width="20" height="6" rx="1.5" />
+                  <rect x="2" y="15" width="20" height="6" rx="1.5" />
+                  <path d="M12 9v6" />
+                </svg>
+              </div>
+              <div>
+                <h3>Network Engineering</h3>
+                <p>Memahami konfigurasi perangkat jaringan seperti switch dan router (CCNA), implementasi jaringan nirkabel (Wi-Fi Mesh), serta troubleshooting konektivitas jaringan.</p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 12h14" />
+                  <circle cx="5" cy="12" r="2.5" />
+                  <circle cx="19" cy="12" r="2.5" />
+                  <path d="M8 7l4-3 4 3" />
+                  <path d="M8 17l4 3 4-3" />
+                </svg>
+              </div>
+              <div>
+                <h3>Fiber Optic &amp; OSP Backbone</h3>
+                <p>Pengukuran OTDR &amp; OPM, verifikasi atenuasi &amp; splice loss, Factory Acceptance Test (FAT) kabel FO, serta Uji Terima (Site Acceptance Testing).</p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card reveal">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="3" />
+                  <circle cx="5" cy="6" r="2" />
+                  <circle cx="19" cy="6" r="2" />
+                  <circle cx="5" cy="18" r="2" />
+                  <circle cx="19" cy="18" r="2" />
+                  <path d="M6.8 7.5L10 10.2M17.2 7.5L14 10.2M6.8 16.5L10 13.8M17.2 16.5L14 13.8" />
+                </svg>
+              </div>
+              <div>
+                <h3>Internet of Things (IoT)</h3>
+                <p>Perancangan dan pengembangan perangkat IoT berbasis ESP32, ESP8266, serta Arduino beserta integrasi dan kalibrasi sensor.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // PENDIDIKAN</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-list">
+          <article class="glass-card education-card reveal">
+            <div class="edu-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div class="edu-body">
+              <div class="edu-top">
+                <div>
+                  <h3>Politeknik Negeri Semarang</h3>
+                  <p class="edu-degree">Jurusan Teknik Elektro &mdash; Program Studi D4 Teknik Telekomunikasi</p>
+                </div>
+                <div class="edu-period">
+                  <span class="mono-pill">2023 – 2027</span>
+                </div>
+              </div>
+
+              <div class="edu-details">
+                <div class="edu-meta-box">
+                  <span class="meta-label">Lokasi</span>
+                  <span class="meta-value">Semarang, Jawa Tengah</span>
+                </div>
+                <div class="edu-meta-box">
+                  <span class="meta-label">Organisasi</span>
+                  <span class="meta-value">Himpunan Mahasiswa Elektro (Divisi Teknik)</span>
+                </div>
+                <div class="edu-meta-box">
+                  <span class="meta-label">Tugas Akhir</span>
+                  <span class="meta-value">Wi-Fi Mesh Multi-Hop Self-Healing &amp; Chatbot Monitoring</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card education-card reveal">
+            <div class="edu-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <div class="edu-body">
+              <div class="edu-top">
+                <div>
+                  <h3>SMK Negeri 3 Semarang</h3>
+                  <p class="edu-degree">Jurusan Teknik Tenaga Listrik</p>
+                </div>
+                <div class="edu-period">
+                  <span class="mono-pill">2019 – 2023</span>
+                </div>
+              </div>
+
+              <div class="edu-details edu-details-two">
+                <div class="edu-meta-box">
+                  <span class="meta-label">Lokasi</span>
+                  <span class="meta-value">Semarang, Jawa Tengah</span>
+                </div>
+                <div class="edu-meta-box">
+                  <span class="meta-label">Tugas Akhir SMK</span>
+                  <span class="meta-value">Instalasi Penerangan Jalan Umum Menggunakan Solar Cell</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // KOMPETENSI</span>
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subtitle">
+            Kompetensi teknis di bidang Jaringan Telekomunikasi, Fiber Optik, IoT, dan Ketenagalistrikan beserta Soft Skills pendukung.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter kategori keahlian">
+          <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">
+            Semua Keahlian
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="technical" role="tab" aria-selected="false">
+            Technical Skills
+          </button>
+          <button type="button" class="filter-btn" data-skill-filter="soft" role="tab" aria-selected="false">
+            Soft Skills
+          </button>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-group reveal" data-skill-category="technical">
+            <div class="group-header">
+              <h3>Technical &amp; Hard Skills</h3>
+              <span class="mono-label">7 Core Competencies</span>
+            </div>
+            <ul class="skill-grid">
+              <li class="glass-card skill-card">
+                <span class="skill-code">01</span>
+                <h4>Fiber Optic</h4>
+                <p>Pengujian dan analisis jaringan serat optik, pengukuran OTDR &amp; OPM, verifikasi atenuasi, splice loss, Uji Terima, serta Factory Acceptance Test (FAT) kabel FO.</p>
+              </li>
+              <li class="glass-card skill-card">
+                <span class="skill-code">02</span>
+                <h4>Network Engineering</h4>
+                <p>Network Troubleshooting (CCNA), konfigurasi switching &amp; routing, serta implementasi jaringan nirkabel (Wi-Fi Mesh).</p>
+              </li>
+              <li class="glass-card skill-card">
+                <span class="skill-code">03</span>
+                <h4>Network Monitoring</h4>
+                <p>Pemantauan performa, ketersediaan, dan stabilitas konektivitas jaringan secara berkala maupun real-time, termasuk integrasi sistem monitoring berbasis chatbot.</p>
+              </li>
+              <li class="glass-card skill-card">
+                <span class="skill-code">04</span>
+                <h4>Radio Engineering</h4>
+                <p>Kompetensi RF Engineer bersertifikasi BNSP dalam analisis sinyal frekuensi radio, propagasi gelombang, dan evaluasi sistem komunikasi nirkabel.</p>
+              </li>
+              <li class="glass-card skill-card">
+                <span class="skill-code">05</span>
+                <h4>Internet of Things (IoT)</h4>
+                <p>Perancangan sistem, integrasi dan kalibrasi sensor, serta pemeliharaan perangkat IoT berbasis ESP32, ESP8266, dan Arduino.</p>
+              </li>
+              <li class="glass-card skill-card">
+                <span class="skill-code">06</span>
+                <h4>Microsoft Office</h4>
+                <p>Pengolahan data serta penyusunan laporan teknis dan dokumen proyek secara terstruktur menggunakan Microsoft Word dan Excel.</p>
+              </li>
+              <li class="glass-card skill-card">
+                <span class="skill-code">07</span>
+                <h4>Otomatisasi AI</h4>
+                <p>Mengembangkan alur otomatisasi pengolahan dan rekapitulasi data teknis menggunakan AI untuk meningkatkan efisiensi kerja.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal" data-skill-category="soft">
+            <div class="group-header">
+              <h3>Soft Skills &amp; Bahasa</h3>
+              <span class="mono-label">Verified from CV</span>
+            </div>
+            <ul class="soft-skill-list">
+              <li class="glass-card soft-card">
+                <span class="soft-dot" aria-hidden="true"></span>
+                <div>
+                  <h4>Teamwork &amp; Leadership</h4>
+                  <p>Terbukti melalui kolaborasi proyek tim, Ketua Pelaksana Seminar Nasional, dan koordinasi vendor lapangan.</p>
+                </div>
+              </li>
+              <li class="glass-card soft-card">
+                <span class="soft-dot" aria-hidden="true"></span>
+                <div>
+                  <h4>Problem Solving &amp; Troubleshooting</h4>
+                  <p>Analisis kendala teknis sensor IoT, sistem kelistrikan, serta verifikasi parameter jaringan sesuai SOP.</p>
+                </div>
+              </li>
+              <li class="glass-card soft-card">
+                <span class="soft-dot" aria-hidden="true"></span>
+                <div>
+                  <h4>Critical Thinking &amp; Disiplin</h4>
+                  <p>Menganalisis akar permasalahan secara objektif sebelum mengambil keputusan teknis, serta konsisten menjaga ketepatan waktu dan standar mutu kerja.</p>
+                </div>
+              </li>
+              <li class="glass-card soft-card">
+                <span class="soft-dot" aria-hidden="true"></span>
+                <div>
+                  <h4>Bahasa</h4>
+                  <p>Bahasa Indonesia (Native) dan Bahasa Inggris (Conversation) untuk komunikasi lisan maupun tulisan.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // PENGALAMAN</span>
+          <h2 class="section-title">Experience</h2>
+          <p class="section-subtitle">
+            Pengalaman kerja magang industri, praktek kerja lapangan, serta kontribusi aktif di organisasi dan kepanitiaan.
+          </p>
+        </div>
+
+        <h3 class="subsection-heading reveal">Pengalaman Kerja</h3>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card experience-card">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-company">PT Infrastruktur Telekomunikasi Indonesia (Telkominfra)</span>
+                  <h4 class="exp-role">Project &amp; Service Delivery Intern (Project Engineer Intern)</h4>
+                  <p class="exp-unit">Unit: Project &amp; Service Delivery 2, OSP FO Backbone &amp; RMJ</p>
+                </div>
+                <div class="exp-period">
+                  <span class="mono-pill">23 February 2026 – 21 August 2026</span>
+                </div>
+              </div>
+
+              <div class="exp-divider"></div>
+
+              <ul class="exp-activities">
+                <li>Optical Power Meter measurement &amp; mengembangkan otomatisasi berbasis AI dan Makro Excel untuk mempercepat rekapitulasi data OPM.</li>
+                <li>OTDR measurement and data processing menggunakan Makro Microsoft Excel untuk meningkatkan efisiensi operasional.</li>
+                <li>Site acceptance testing (Uji Terima) untuk memverifikasi atenuasi, splice loss, dan kesesuaian pekerjaan lapangan dengan SOP.</li>
+                <li>Factory Acceptance Test (FAT) untuk mendukung evaluasi teknis, peninjauan dokumentasi, dan penerimaan kabel FO.</li>
+                <li>Project documentation dengan menyusun serta memvalidasi dokumen teknis (Berita Acara Commissioning Test &amp; Laporan Uji Terima).</li>
+                <li>Field and vendor coordination untuk memantau kemajuan harian serta memastikan kelancaran pelaksanaan proyek.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="glass-card experience-card">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-company">PT Pertamina Lubricants</span>
+                  <h4 class="exp-role">Maintenance (Praktek Kerja Lapangan)</h4>
+                  <p class="exp-unit">Divisi Pemeliharaan Fasilitas &amp; Mesin Produksi</p>
+                </div>
+                <div class="exp-period">
+                  <span class="mono-pill">Juli 2022 – Desember 2022</span>
+                </div>
+              </div>
+
+              <div class="exp-divider"></div>
+
+              <ul class="exp-activities">
+                <li>Melakukan pengecekan rutin terhadap sarana fasilitas dan mesin produksi guna menjaga kelancaran operasional.</li>
+                <li>Meningkatkan efisiensi crew maintenance pada perbaikan sarana fasilitas dan mesin produksi setiap hari.</li>
+                <li>Mencatat hasil konsumsi listrik perusahaan untuk pendataan dan pelaporan kepada penyedia.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subsection-heading org-heading reveal">Pengalaman Organisasi</h3>
+        <div class="org-grid">
+          <article class="glass-card org-card reveal">
+            <div class="org-top">
+              <span class="mono-pill">Mei 2024 – Juni 2025</span>
+            </div>
+            <h4>Himpunan Mahasiswa Elektro Politeknik Negeri Semarang</h4>
+            <p class="org-role">Staff Divisi Teknik</p>
+            <ul class="org-list">
+              <li>Memelihara barang elektronik untuk Himpunan Mahasiswa Jurusan Teknik Elektro.</li>
+              <li>Membantu Jurusan Teknik Elektro meningkatkan pengetahuan dan kemampuan mahasiswa di bidang Teknik Elektro.</li>
+            </ul>
+          </article>
+
+          <article class="glass-card org-card reveal">
+            <div class="org-top">
+              <span class="mono-pill">Agustus 2024 – Oktober 2024</span>
+            </div>
+            <h4>Seminar Nasional</h4>
+            <p class="org-role">Ketua Pelaksana</p>
+            <ul class="org-list">
+              <li>Merancang konsep dan tema acara hingga berhasil mendatangkan 150 peserta.</li>
+              <li>Memantau seluruh sie dan memberikan solusi tepat agar acara berjalan lancar.</li>
+              <li>Berkoordinasi dengan pihak eksternal hingga memperoleh dukungan sponsor perusahaan besar.</li>
+            </ul>
+          </article>
+
+          <article class="glass-card org-card reveal">
+            <div class="org-top">
+              <span class="mono-pill">Desember 2023 – Februari 2024</span>
+            </div>
+            <h4>Sharing Technology</h4>
+            <p class="org-role">Sie Acara (Volunteer)</p>
+            <ul class="org-list">
+              <li>Menyusun konsep acara hingga mendatangkan 140 peserta.</li>
+              <li>Menyusun rundown acara agar berjalan efektif dan tepat waktu.</li>
+              <li>Menjadi koordinator MC untuk menjaga keselarasan komunikasi dengan tim lapangan.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // PORTOFOLIO PROYEK</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Ringkasan proyek Internet of Things (IoT), instalasi energi surya, dan topik Tugas Akhir jaringan nirkabel.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal">
+            <div class="project-top">
+              <span class="project-category">IoT System &bull; Okt – Des 2024</span>
+              <span class="project-index">PRJ-01</span>
+            </div>
+            <h3 class="project-title">Smart Door Lock (IoT)</h3>
+            <p class="project-summary">
+              <strong>IoT Smart Door Lock dengan ESP32 Menggunakan PIN</strong> (Tugas Besar Mikroprosesor &amp; Interface). Mendesain dan merancang brankas untuk pengaplikasian Smart Door Lock agar beroperasi andal dan rapi.
+            </p>
+            <div class="project-tags">
+              <span class="tag">ESP32</span>
+              <span class="tag">IoT</span>
+              <span class="tag">PIN Security</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary project-detail-btn"
+                data-project-id="smart-door-lock"
+              >
+                Lihat Ringkasan
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal">
+            <div class="project-top">
+              <span class="project-category">IoT System &bull; Sep 2024 – Jan 2025</span>
+              <span class="project-index">PRJ-02</span>
+            </div>
+            <h3 class="project-title">Smart Trash Bin (IoT)</h3>
+            <p class="project-summary">
+              <strong>IoT Smart Trash Pemilah Organik dan Anorganik</strong> (Tugas Besar Rancangan Proyek Telekomunikasi). Merancang desain sistem serta troubleshooting sensor agar sensitif memilah sampah organik dan anorganik.
+            </p>
+            <div class="project-tags">
+              <span class="tag">IoT</span>
+              <span class="tag">Sensor Calibration</span>
+              <span class="tag">Automation</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary project-detail-btn"
+                data-project-id="smart-trash-bin"
+              >
+                Lihat Ringkasan
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 (Tugas Akhir) -->
+          <article class="glass-card project-card project-featured reveal">
+            <div class="project-top">
+              <span class="project-category featured-badge">Tugas Akhir</span>
+              <span class="project-index">PRJ-03</span>
+            </div>
+            <h3 class="project-title">Wireless Mesh Self-Healing Network</h3>
+            <p class="project-thesis-title">
+              &ldquo;Implementasi dan Analisis Wi-Fi Mesh Multi-Hop dengan Mekanisme Self Healing dan Sistem Monitoring Jaringan Berbasis Chatbot&rdquo;
+            </p>
+            <div class="project-tags">
+              <span class="tag">Wi-Fi Mesh</span>
+              <span class="tag">Self-Healing</span>
+              <span class="tag">Network Monitoring</span>
+              <span class="tag">Chatbot</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-primary project-detail-btn"
+                data-project-id="wireless-mesh"
+              >
+                Lihat Ringkasan Tugas Akhir
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 (SMK Solar Cell) -->
+          <article class="glass-card project-card reveal">
+            <div class="project-top">
+              <span class="project-category">Electrical &bull; Okt – Des 2021</span>
+              <span class="project-index">PRJ-04</span>
+            </div>
+            <h3 class="project-title">Penerangan Jalan Umum Solar Cell</h3>
+            <p class="project-summary">
+              <strong>Instalasi Penerangan Jalan Umum Menggunakan Solar Cell</strong> (Tugas Akhir SMK Negeri 3 Semarang). Analisis performa sistem, penerapan instalasi bebas korsleting, dan kerja sama tim.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Solar Cell</span>
+              <span class="tag">Electrical Installation</span>
+              <span class="tag">Safety</span>
+            </div>
+            <div class="project-footer">
+              <button
+                type="button"
+                class="btn btn-sm btn-secondary project-detail-btn"
+                data-project-id="solar-pju"
+              >
+                Lihat Ringkasan
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATES -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 // SERTIFIKAT &amp; LISENSI</span>
+          <h2 class="section-title">Certificates</h2>
+          <p class="section-subtitle">
+            Sertifikasi kompetensi nasional dan pelatihan jaringan resmi yang telah diraih.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="glass-card cert-card reveal">
+            <div class="cert-header">
+              <span class="cert-badge">BNSP</span>
+              <span class="mono-label">2025 – 2028</span>
+            </div>
+            <h3>RF Engineer &ndash; Teknik Telekomunikasi</h3>
+            <p class="cert-issuer">Badan Nasional Sertifikasi Profesi (BNSP)</p>
+            <p class="cert-desc">
+              Sertifikasi kompetensi profesi bidang Radio Frequency (RF) Engineer dan Teknik Telekomunikasi.
+            </p>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-header">
+              <span class="cert-badge">Cisco</span>
+              <span class="mono-label">Juni 2025</span>
+            </div>
+            <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+            <p class="cert-desc">
+              Kompetensi konfigurasi switching, VLAN, routing dinamis/statis, serta jaringan nirkabel perusahaan.
+            </p>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-header">
+              <span class="cert-badge">Cisco</span>
+              <span class="mono-label">Februari 2025</span>
+            </div>
+            <h3>CCNA: Introduction to Networks</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+            <p class="cert-desc">
+              Pemahaman arsitektur jaringan komputer, model OSI/TCP-IP, pengalamatan IPv4/IPv6, dan dasar konfigurasi router/switch.
+            </p>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-header">
+              <span class="cert-badge">Cisco</span>
+              <span class="mono-label">November 2024</span>
+            </div>
+            <h3>Operating Systems Basics Course</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+            <p class="cert-desc">
+              Dasar administrasi sistem operasi, manajemen proses, keamanan dasar perangkat, dan pemecahan masalah OS.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">07 // KONTAK</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Terbuka untuk diskusi akademik, kolaborasi proyek infrastruktur jaringan, serta peluang karier di bidang telekomunikasi dan network engineering.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Email Card -->
+          <article class="glass-card contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+            </div>
+            <div class="contact-body">
+              <div class="contact-title-row">
+                <h3>Email Profesional</h3>
+              </div>
+              <p class="contact-value" id="emailAddressText">chandrakusuma024@gmail.com</p>
+              <div class="contact-actions">
+                <a href="mailto:chandrakusuma024@gmail.com" class="btn btn-sm btn-primary">Kirim Email</a>
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary"
+                  id="copyEmailBtn"
+                  data-copy-text="chandrakusuma024@gmail.com"
+                >
+                  Salin Email
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- LinkedIn Card -->
+          <article class="glass-card contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+            <div class="contact-body">
+              <div class="contact-title-row">
+                <h3>LinkedIn</h3>
+              </div>
+              <p class="contact-value">linkedin.com/in/wahyu-chandra-kusuma-</p>
+              <div class="contact-actions">
+                <a
+                  href="https://www.linkedin.com/in/wahyu-chandra-kusuma-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-secondary"
+                >
+                  Buka LinkedIn
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- GitHub Card -->
+          <article class="glass-card contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </div>
+            <div class="contact-body">
+              <div class="contact-title-row">
+                <h3>GitHub</h3>
+              </div>
+              <p class="contact-value">github.com/wahyu-chandra-kusuma</p>
+              <div class="contact-actions">
+                <a
+                  href="https://github.com/wahyu-chandra-kusuma"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-secondary"
+                >
+                  Buka GitHub
+                </a>
+                <a
+                  href="https://github.com/wahyu-chandra-kusuma/personal-digital-cv"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-ghost"
+                >
+                  Lihat Repo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-dialog glass-card">
+      <div class="modal-header">
+        <div>
+          <span class="project-category" id="modalCategory">Project</span>
+          <h3 id="modalTitle">Judul Proyek</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tutup detail proyek">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; <span id="currentYear">2026</span> Wahyu Chandra Kusuma &bull; Personal Digital CV &mdash; Manajemen Jaringan Telekomunikasi.
+      </p>
+      <div class="footer-links">
+        <a href="#profile">Kembali ke Atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Kembali ke atas halaman"
+    title="Kembali ke atas"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
