@@ -14,8 +14,8 @@ Aplikasi web front-end statis dengan tema **Modern Technology Professional Portf
 - Profil diri dan ringkasan tentang penulis
 - Latar belakang pendidikan
 - Kompetensi teknis dan soft skills
-- Pengalaman magang di PT Infrastruktur Telekomunikasi Indonesia (Telkominfra) serta pengalaman organisasi
-- Proyek IoT dan Tugas Akhir jaringan Wi-Fi Mesh self-healing
+- Pengalaman magang serta pengalaman organisasi
+- Proyek IoT dan Tugas Akhir
 - Sertifikat (BNSP/Cisco)
 - Kontak profesional (email, LinkedIn, GitHub)
 
