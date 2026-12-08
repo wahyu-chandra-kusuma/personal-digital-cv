@@ -4,7 +4,7 @@ Website **Personal Digital CV & Portfolio** milik **Wahyu Chandra Kusuma**, maha
 
 ## Demo
 
-- **Website:** https://personal-digital-cv.vercel.app *(ganti dengan URL Vercel yang sebenarnya)*
+- **Website:** https://personal-digital-cv-chandra.vercel.app/
 - **Repository:** https://github.com/wahyu-chandra-kusuma/personal-digital-cv
 
 ## Deskripsi Proyek
